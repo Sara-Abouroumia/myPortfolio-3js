@@ -111,7 +111,7 @@ spaceTexture.colorSpace = THREE.SRGBColorSpace;
 scene.background = spaceTexture;
 
 // Avatar
-const saraTexture =  textureLoader.load('assets/sara.jpeg');
+const saraTexture =  textureLoader.load('assets/sara.jpg');
 saraTexture.colorSpace = THREE.SRGBColorSpace;
 
 const sara = new THREE.Mesh(
